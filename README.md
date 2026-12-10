@@ -7,7 +7,7 @@ What it does
 Uploads videos to YouTube channels that OMNi Creative Solutions owns, at a scheduled time.
 Reads those channels' own video and viewing figures, to report how the videos perform.
 Privacy
-See the Privacy Policy.
+See the [Privacy Policy](privacy.md)
 
 Contact
 omnicreative.marketing.social@gmail.com
